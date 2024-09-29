@@ -1,1 +1,1 @@
-Welcome to the KGU6-back wiki!
+WIKI는 KGU 프로젝트를 개발하면서 있던건 프로젝트나 이슈에 대해서 정리합니다.
